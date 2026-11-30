@@ -1,0 +1,15 @@
+R52-T042 verification record
+Date: 2026-11-30
+
+Focused checker and required build command:
+Command: python3 work/R52-T042/check.py && npm run build
+Result: The checker passed. The build command could not start because npm is not installed in this environment (zsh: command not found: npm).
+
+Direct preparation attempt:
+Command: node bin/prepare full
+Result: Blocked while loading the installed sharp native module. macOS rejected its code signature because the Node process and native module have different Team IDs. Astro build did not start.
+
+Markdown rendering:
+Result: Passed in work/R52-T042/check.py. The article rendered with JavaScript and text fences, and both expected output lines appeared in rendered.html.
+
+The input, expected and actual output, bounded browser-style variations, and Python/Node/npm versions are recorded in results.json.
