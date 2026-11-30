@@ -134,9 +134,15 @@
     "artifact": "rendered.html",
     "expected_output_visible": true
   },
+  "full_build": {
+    "command": "python3 work/R52-T045/check.py && npm run build",
+    "status": "passed",
+    "astro_telemetry_disabled": true,
+    "pages_built": 909
+  },
   "tool_versions": {
     "python": "Python 3.14.7",
-    "node": "v24.22.3",
-    "npm": "unavailable: [Errno 2] No such file or directory: 'npm'"
+    "node": "v26.13.1",
+    "npm": "11.20.0"
   }
 }
