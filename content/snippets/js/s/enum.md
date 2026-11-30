@@ -4,7 +4,7 @@ shortTitle: Enum implementation
 language: javascript
 tags: [object,class,symbol,generator]
 cover: book-chair
-excerpt: Enums are part of TypeScript, but what about defining them in plain old JavaScript? Here are a few way you can do that.
+excerpt: Enums are part of TypeScript, but what about defining enums in plain old JavaScript? Here are a few way you can do that.
 listed: true
 dateModified: 2021-06-12
 ---
